@@ -4,6 +4,8 @@
 
 STLover is an intuitive 3D model viewer designed specifically for Haiku, for working with STL (stereolithography) files.  It focuses on ease of use while providing powerful tools for visualization, analysis, and basic editing of 3D models.  The application is suitable for a wide range of users: engineers, designers, 3D printing enthusiasts, and anyone who needs an effective tool for working with STL files.
 
+![screenshot150](https://github.com/user-attachments/assets/6abd3ee4-a91b-4faa-a68e-bc4924a9784a)
+
 ### Features
 
 #### 1. Model Viewing
