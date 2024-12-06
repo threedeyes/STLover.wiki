@@ -15,7 +15,7 @@ STLover is an intuitive 3D model viewer designed specifically for Haiku, for wor
     * STL (Binary)
 
 * **Viewing Modes:**
-    * **Point Cloud:** Displays the model as a set of points.
+    * **Points:** Displays the model as a set of points.
     * **Wireframe:** Displays the edges of the model.
     * **Solid:**  Renders the model in a solid gray color.
 
