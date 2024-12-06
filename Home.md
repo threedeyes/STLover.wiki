@@ -19,6 +19,8 @@ STLover is an intuitive 3D model viewer designed specifically for Haiku, for wor
     * **Wireframe:** Displays the edges of the model.
     * **Solid:**  Renders the model in a solid gray color.
 
+<img src="https://github.com/user-attachments/assets/51d59212-f139-4ec3-877a-6e5f29e79c96" width=256><img src="https://github.com/user-attachments/assets/22b23369-9f01-4e49-bd6b-cc936fe528c1" width=256><img src="https://github.com/user-attachments/assets/f13d82a7-e1df-47b2-b725-ef6e02587e55" width=256>
+
 * **Projections:**
     * **Perspective:** Creates a realistic view with perspective.
     * **Orthographic:** Provides an accurate representation of dimensions without perspective distortion.
