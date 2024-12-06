@@ -40,6 +40,8 @@ STLover is an intuitive 3D model viewer designed specifically for Haiku, for wor
     * **OXY Plane:**  Provides an orientation reference.
     * **Coordinate Axes:** Displays X, Y, and Z axes either on the OXY plane or as a compass in the bottom-right corner of the screen.
 
+<img src="https://github.com/user-attachments/assets/283b4406-9d4b-410e-85a8-7fe14daaf79e" width=256><img src="https://github.com/user-attachments/assets/d957a35f-e26e-4815-85b4-501be232c5bf" width=256><img src="https://github.com/user-attachments/assets/c1549084-5e48-4ac5-9408-0d58f4c98f1d" width=256>
+
 
 #### 2. Model Editing
 
@@ -49,6 +51,12 @@ STLover is an intuitive 3D model viewer designed specifically for Haiku, for wor
     * **Scaling:** Uniform and per-axis scaling.
     * **Mirroring:** Across XY, XZ, and YZ planes.
 
+![screenshot161](https://github.com/user-attachments/assets/233f7e77-0131-477e-a999-b8f1a0f1f335)
+![screenshot162](https://github.com/user-attachments/assets/ed660e0f-170a-4469-9670-528391d5a2b6)
+
+![screenshot164](https://github.com/user-attachments/assets/7f25de01-98f5-40c0-85d9-9b14a17abecd)
+![screenshot165](https://github.com/user-attachments/assets/5534ac05-abe9-4984-86f7-5263d8b508f3)
+
 * **Geometry Fixing:**
     * **Find and connect nearby facets**
     * **Correct bad facets**
@@ -57,6 +65,8 @@ STLover is an intuitive 3D model viewer designed specifically for Haiku, for wor
     * **Check and fix normals direction**
     * **Check and fix normal values**
     * **Reverse all facets and normals direction**
+
+![screenshot159](https://github.com/user-attachments/assets/0c49748f-0674-4f69-9920-1fbd5fa25034)
 
 
 #### 3. Additional Features
@@ -72,21 +82,3 @@ Install STLover via HaikuDepot or from the terminal using the command:
 ```bash
 pkgman install stlover
 ```
-
-### Usage
-
-1. Launch: From the applications menu.
-2. Open File: "File" -> "Open".
-3. Navigation: Use mouse and keyboard.
-4. Editing: Use the editing tools as needed.
-5. Model Information: "View" -> "Statistics".
-6. Export: "File" -> "Save As...".
-
-
-### System Requirements
-
-* Haiku R1 or later.
-
-### License
-
-GPL-2.0
